@@ -23,6 +23,8 @@ Each standalone release includes three files—you only need to download the `.m
 | `ChibiDesk_<version>_x64_en-US.msi.sig` | Minisign cryptographic signature used by the in-app updater |
 | `latest.json` | Updater manifest read from `releases/latest/download/latest.json` |
 
+> **Note:** GitHub automatically attaches `Source code (zip)` and `Source code (tar.gz)` links to every release. This repository contains no application source code, so those archives contain only `README.md`.
+
 ---
 
 ## What's Inside ChibiDesk
