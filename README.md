@@ -49,7 +49,7 @@ Each standalone release includes three files—you only need to download the `.m
 ## Installation
 
 ### Standalone `.msi`
-1. Download `ChibiDesk_1.0.0_x64_en-US.msi` from the [v1.0.0 release](https://github.com/gen-ayu/ChibiDesk-Releases/releases/tag/v1.0.0) (or [Latest](https://github.com/gen-ayu/ChibiDesk-Releases/releases/latest)).
+1. Download `ChibiDesk_1.0.1_x64_en-US.msi` from the [v1.0.1 release](https://github.com/gen-ayu/ChibiDesk-Releases/releases/tag/v1.0.1) (or [Latest](https://github.com/gen-ayu/ChibiDesk-Releases/releases/latest)).
 2. Run the installer and follow the setup prompts.
 3. Launch **ChibiDesk** from the Start Menu or desktop.
 
@@ -68,17 +68,18 @@ Before installing an update, ChibiDesk verifies the `.msi` against the public ke
 
 ## Version History
 
-### v1.0.0 — December 24, 2026
-First major release and baseline for this repository.
+### v1.0.1 — December 26, 2026
+Current release of ChibiDesk for Windows x64.
 
 - Native DirectComposition overlays
 - `libmpv` video wallpaper playback
 - 6 built-in mascot stickers (5 animated + 1 static)
 - Clean WebView2 tray teardown on close and exit
-- Hardened asset library and explicit allowlisted external-link handling
+- Hardened filesystem/IPC containment and explicit allowlisted external-link handling
+- Explorer recovery fixes and live tray-to-editor overlay sync
 - Signed standalone updater manifest (`latest.json`)
 
-**Standalone artifact:** `ChibiDesk_1.0.0_x64_en-US.msi` (`58.62 MB`, x64)
+**Standalone artifact:** `ChibiDesk_1.0.1_x64_en-US.msi` (`58.65 MB`, x64)
 
 ---
 
